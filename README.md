@@ -1,13 +1,12 @@
 # 김홍원 | 개발 포트폴리오
 
-공기업 전산·IT 직무를 희망한다. 팀 프로젝트에서 Flutter 앱의 커뮤니티 기능을 개발하고, FastAPI 백엔드로 AI 분석 결과를 웹 화면에 연결했다.
+공기업 전산·IT 직무를 준비하고 있습니다. 모바일 앱 프로젝트에서는 Flutter와 Firebase를 활용해 커뮤니티 기능을 개발했습니다. 캡스톤디자인에서는 FastAPI로 백엔드를 구현하고, 스미싱 문자와 QR코드의 AI 분석 결과를 웹 화면에서 확인할 수 있도록 연동했습니다.
 
 ## TimeBlock · 대학생 시간표 및 커뮤니티 앱
 
 **담당** · 커뮤니티 개발 및 Firebase 연동
 
-- Firestore에 게시글과 댓글을 저장하고 변경 내역을 화면에 실시간으로 반영했다.
-- 같은 기기에서 계정을 바꿔도 동일한 시간표가 표시되는 문제를 해결했다. Firebase UID별로 SQLite 파일을 분리하고 두 계정으로 전환해 동작을 확인했다.
+TimeBlock은 대학생이 수업과 학업 일정을 한곳에서 관리할 수 있는 모바일 앱입니다. 주간 시간표를 만들고 과목별 학점과 과제·시험 일정을 확인할 수 있습니다. 캠퍼스 커뮤니티에서는 게시글과 댓글을 통해 학교생활에 관한 정보를 나눌 수 있습니다.
 
 **사용 기술** · Flutter, Dart, Firebase Authentication, Cloud Firestore, SQLite  
 [TimeBlock 코드와 실행 화면 보기](https://github.com/skseowkd11-lgtm/timeblock_flutter)
@@ -16,7 +15,7 @@
 
 **담당** · FastAPI 백엔드 개발 및 AI·프론트엔드 연동
 
-- 프론트엔드의 판별 요청을 AI 분석에 연결하고, 결과를 화면에 표시할 수 있도록 백엔드에서 전달했다.
+의심스러운 문자 메시지, QR코드, 이미지를 분석하는 웹 서비스입니다. 사용자가 확인할 대상을 입력하거나 업로드하면, 스미싱 위험 여부나 이미지의 AI 생성 여부에 대한 판별 결과를 화면에서 확인할 수 있습니다.
 
 **사용 기술** · Python, FastAPI  
 [팀 백엔드 저장소 보기](https://github.com/KNUT-Capstone-Design/KNUT-Capstone-Design-BE)
