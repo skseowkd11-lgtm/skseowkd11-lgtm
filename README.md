@@ -19,3 +19,14 @@ TimeBlock은 대학생이 수업과 학업 일정을 한곳에서 관리할 수 
 
 **사용 기술** · Python, FastAPI  
 [팀 백엔드 저장소 보기](https://github.com/KNUT-Capstone-Design/KNUT-Capstone-Design-BE)
+
+
+
+## 기술 스택
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
